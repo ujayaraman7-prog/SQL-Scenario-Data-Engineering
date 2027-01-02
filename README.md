@@ -1,34 +1,80 @@
-# SQL Practice – Data Engineering
+# SQL Functions – Part 2: Aggregate Functions
 
 ## Project Overview
-This repository contains my SQL learning exercises and scenario-based assignments using MySQL.
 
-The objective is to strengthen my SQL fundamentals and develop practical database skills for a career in Data Engineering.
+This project demonstrates the practical implementation of SQL Aggregate Functions using MySQL.
 
-## Topics Covered
-- DDL – Data Definition Language
-- DML – Data Manipulation Language
-- DQL – Data Query Language
-- DCL – Data Control Language
-- TCL – Transaction Control Language
+Aggregate Functions perform calculations on multiple rows and return summarised results. They are commonly used in business reporting, data analysis and Data Engineering pipelines.
 
-## Tools Used
-- MySQL 8.0
-- MySQL Workbench
-- GitHub
-- Visual Studio Code
+## Tools and Technologies
 
-## Learning Objective
-To practise SQL commands through real-world business scenarios and build a strong foundation for Data Engineering.
+- **Database:** MySQL 8.0
+- **IDE:** MySQL Workbench
+- **Language:** SQL
 
-## Progress
-- [ ] Scenario 1 – Employee Management
-- [ ] Scenario 2 – College Student Database
-- [ ] Scenario 3 – Online Shopping
-- [ ] Scenario 4 – Hospital Database
-- [ ] Scenario 5 – School Management
-- [ ] Scenario 6 – Company Database
-- [ ] Scenario 7 – Banking System
-- [ ] Scenario 8 – Library Management
-- [ ] Scenario 9 – Company Security
-- [ ] Scenario 10 – E-Commerce Database
+## SQL Concepts Covered
+
+- COUNT()
+- SUM()
+- AVG()
+- MIN()
+- MAX()
+- NULL handling in aggregate functions
+- GROUP BY
+- HAVING
+- WHERE
+- ORDER BY
+- Window Functions – Additional practice
+
+## Scenario-Based Assignments
+
+The following five business scenarios were implemented:
+
+| No. | Scenario | Business Requirement |
+|---|---|---|
+| 1 | Employee Salary Summary | Calculate total salary expense across employees. |
+| 2 | Student Average Marks Report | Calculate average marks for SQL course students. |
+| 3 | Product Price Analysis | Identify the highest and lowest product prices. |
+| 4 | Customer Registration Report | Calculate the total number of registered customers. |
+| 5 | Company Salary Dashboard | Generate employee count, total salary, average salary, maximum salary and minimum salary. |
+
+## Key Learning Outcomes
+
+- Understand and implement SQL Aggregate Functions.
+- Calculate business metrics using multiple rows.
+- Understand the difference between COUNT(*) and COUNT(column_name).
+- Handle NULL values in aggregate calculations.
+- Apply filtering using WHERE and HAVING.
+- Group records using GROUP BY.
+- Generate summary reports using SQL.
+- Understand the practical application of aggregate functions in Data Engineering.
+
+## Business and Data Engineering Applications
+
+Aggregate Functions are commonly used in Data Engineering for:
+
+- Daily and monthly sales reporting.
+- Employee salary analysis.
+- Customer data validation.
+- Financial reconciliation.
+- Data warehouse reporting.
+- Business Intelligence dashboards.
+
+## Project Structure
+
+```text
+Assignment-04-function_part2/
+│
+├── DAY5_FUNCTION_PART2_SCENARIO_ASSIGNMENTS.sql
+└── README.md
+```
+
+## Learning Status
+
+**Status:** Completed
+
+All five scenario-based SQL assignments were implemented and executed successfully using MySQL Workbench.
+
+---
+
+*This project is part of my SQL and Data Engineering learning journey.*
